@@ -9,7 +9,7 @@ more robust.
 
 ### Projects
 
-- **[epistemic-shift-distillation](https://github.com/jhmoon19/epistemic-shift-distillation)** · MSc dissertation  
+- **[epistemic-shift-distillation](https://github.com/jhmoon19/epistemic-shift-distillation)** (MSc Dissertation)  
   Text classifiers that hold up on negation, conditionals and epistemic modality: LLM-generated
   counterfactual data and pairwise distillation from Llama-3.3-70B into NeoBERT. SST-5 macro-F1
   22.3 → 40.9 with 8 labels per class.
@@ -23,9 +23,9 @@ more robust.
 
 ### Experience
 
-- **Language Engineer**, NCSoft (Jun 2022 – Nov 2022):
-  - built and refined multilingual parallel corpora for machine translation
-- **Machine Learning Data Constructor**, KISTI (Sep 2020 – Jan 2021):
-  - built and processed Q&A and semantic tagging data from scientific papers
+- **Language Engineer**, NCSoft (Jun 2022 – Nov 2022)
+  - Built and refined multilingual parallel corpora for machine translation
+- **Machine Learning Data Constructor**, KISTI (Sep 2020 – Jan 2021)
+  - Built and processed Q&A and semantic tagging data from scientific papers
 
 answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon)
