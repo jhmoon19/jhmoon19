@@ -7,7 +7,7 @@ an MSc in Speech and Language Processing at the University of Edinburgh with Dis
 I look at language models from a linguist's point of view and design methods that make them
 more robust.
 
-### Making language models more robust
+### Projects
 
 - **[epistemic-shift-distillation](https://github.com/jhmoon19/epistemic-shift-distillation)** · MSc dissertation  
   Text classifiers that hold up on negation, conditionals and epistemic modality: LLM-generated
