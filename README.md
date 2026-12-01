@@ -4,9 +4,8 @@
 
 I studied linguistics, cognitive science and computer science at Korea University, and completed
 an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (2026).
-I look at language models from a linguist's point of view: I diagnose where they fail on
-linguistic structure, such as a negation that reverses a sentence's meaning, and design methods
-that make them more robust to it.
+I look at language models from a linguist's point of view and design methods that make them
+more robust.
 
 ### Making language models more robust
 
