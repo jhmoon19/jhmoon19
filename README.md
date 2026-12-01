@@ -2,10 +2,11 @@
 
 **Linguist at heart, engineer by grit.** 문장과 수식을 함께 읽는 NLP 엔지니어
 
-I studied linguistics, cognitive science and computer science at Korea University, then an MSc
-in Speech and Language Processing at the University of Edinburgh (Distinction, 2026). I look for
-the places where language models break on language, such as a single *not* that flips a
-sentence, and fix them in the data and in training.
+I studied linguistics, cognitive science and computer science at Korea University and completed
+an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (2026).
+My work focuses on finding where language models fail on linguistic structure, such as a
+negation that reverses a sentence's meaning, and on fixing these failures through data and
+training.
 
 ### Making language models more robust
 
@@ -21,8 +22,10 @@ sentence, and fix them in the data and in training.
   Why retrieval makes small models worse on MMLU biology, separated with positive and negative
   controls; a RAG + no-context ensemble cuts negative flips by 2–4× (Qwen2.5 0.5B–3B).
 
+### Experience
 
-Before the MSc: Language Engineer at NCSoft (2022, parallel corpora for machine translation) and
-ML training data construction at KISTI (2020–21).
+- **Language Engineer**, NCSoft (2022): multilingual parallel corpora for machine translation
+- **Machine Learning Data Constructor**, KISTI (2020–21): Q&A and semantic tagging data from
+  scientific papers
 
 answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon)
