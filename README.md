@@ -4,9 +4,9 @@
 
 I studied linguistics, cognitive science and computer science at Korea University, and completed
 an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (2026).
-My work focuses on finding where language models fail on linguistic structure, such as a
-negation that reverses a sentence's meaning, and on fixing these failures through data and
-training.
+I look at language models from a linguist's point of view: I diagnose where they fail on
+linguistic structure, such as a negation that reverses a sentence's meaning, and design methods
+that make them more robust to it.
 
 ### Making language models more robust
 
@@ -24,8 +24,9 @@ training.
 
 ### Experience
 
-- **Language Engineer**, NCSoft (2022): multilingual parallel corpora for machine translation
-- **Machine Learning Data Constructor**, KISTI (2020–21): Q&A and semantic tagging data from
-  scientific papers
+- **Language Engineer**, NCSoft (Jun 2022 – Nov 2022): built and refined multilingual parallel
+  corpora for machine translation
+- **Machine Learning Data Constructor**, KISTI (Sep 2020 – Jan 2021): built and processed Q&A and
+  semantic tagging data from scientific papers
 
 answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon)
