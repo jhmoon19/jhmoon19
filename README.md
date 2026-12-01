@@ -1,6 +1,6 @@
-## Jinhyun Moon (문진현)
+## Jinhyun Moon
 
-**Linguist at heart, engineer by grit.** 문장과 수식을 함께 읽는 NLP 엔지니어
+**Linguist at heart, engineer by grit.** 문장과 수식을 함께 읽는 NLP 엔지니어.
 
 I studied linguistics, cognitive science and computer science at Korea University, and completed
 an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (2026).
