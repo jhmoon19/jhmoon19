@@ -21,12 +21,6 @@ sentence, and fix them in the data and in training.
   Why retrieval makes small models worse on MMLU biology, separated with positive and negative
   controls; a RAG + no-context ensemble cuts negative flips by 2–4× (Qwen2.5 0.5B–3B).
 
-### Also
-
-- [TorchCode](https://github.com/jhmoon19/TorchCode): PyTorch building blocks (normalisation layers,
-  activations, losses, initialisation, conv2d) implemented from their definitions
-- [formant-vowel-synthesis](https://github.com/jhmoon19/formant-vowel-synthesis): source–filter
-  synthesis of a vowel in NumPy, from an undergraduate phonetics course
 
 Before the MSc: Language Engineer at NCSoft (2022, parallel corpora for machine translation) and
 ML training data construction at KISTI (2020–21).
