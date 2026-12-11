@@ -3,7 +3,7 @@
 **Linguist at heart, engineer by grit.**
 
 I studied linguistics, cognitive science and computer science at Korea University, and completed
-an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (2026).
+an MSc in Speech and Language Processing at the University of Edinburgh with Distinction (Nov 2026).
 I look at language models from a linguist's point of view and design methods that make them
 more robust.
 
