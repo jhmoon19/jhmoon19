@@ -14,7 +14,7 @@ more robust.
   counterfactual data and pairwise distillation from Llama-3.3-70B into NeoBERT. SST-5 macro-F1
   22.3 → 40.9 with 8 labels per class.
 - **[grpo-reward-hacking](https://github.com/jhmoon19/grpo-reward-hacking)**  
-  - Small-model GRPO (Qwen2.5-0.5B, GSM8K) that learned the answer format instead of the maths:
+  - Small-model GRPO (Qwen2.5-0.5B, GSM8K) that learned the answer format instead of the math:
   diagnosed from the training signal, then fixed by redesigning the reward and the update.
   Dev accuracy 39.5 → 47.5%.
 - **[rag-noise-robustness](https://github.com/jhmoon19/rag-noise-robustness)**  
@@ -24,6 +24,6 @@ more robust.
 ### Experience
 
 - **Language Engineer**, NCSoft (Jun 2022 – Nov 2022): Built and refined multilingual parallel corpora for machine translation
-- **Machine Learning Data Constructor**, KISTI (Sep 2020 – Jan 2021): Built Q&A and semantic tagging data from scientific papers
+- **Machine Learning Data Specialist**, KISTI (Sep 2020 – Jan 2021): Built Q&A and semantic tagging data from scientific papers
 
 answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon) · [Portfolio (PDF, Korean)](https://drive.google.com/file/d/15AKdPgTHd_4lI-I_qAFL4wsImYkakWSB/view?usp=drive_link)
