@@ -26,4 +26,4 @@ more robust.
 - **Language Engineer**, NCSoft (Jun 2022 – Nov 2022): Built and refined multilingual parallel corpora for machine translation
 - **Machine Learning Data Constructor**, KISTI (Sep 2020 – Jan 2021): Built Q&A and semantic tagging data from scientific papers
 
-answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon)
+answlsgus@gmail.com · [LinkedIn](https://www.linkedin.com/in/jinhyun-moon) · [Portfolio (PDF, Korean)](https://drive.google.com/file/d/15AKdPgTHd_4lI-I_qAFL4wsImYkakWSB/view?usp=drive_link)
